@@ -1,0 +1,46 @@
+@media screen and (max-width: 426px) {
+    body {
+        padding: 10px;
+        align-items: flex-start;
+    }
+
+    .quadro {
+        padding: 20px 16px;
+        border-radius: 20px;
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    /* одна колонка: сбрасываем явные места */
+    .quadro > div,
+    .quadro > button {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    #nadname {
+        font-size: 16px;
+        word-spacing: 20px;
+    }
+
+    #name {
+        font-size: 30px;
+    }
+
+    label {
+        font-size: 20px;
+    }
+
+    input,
+    select {
+        font-size: 22px;
+    }
+
+    input[type="file"] {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 40px;
+    }
+}

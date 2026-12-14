@@ -1,0 +1,32 @@
+@media screen and (max-width: 769px) {
+    .quadro {
+        max-width: 600px;
+        padding: 30px 24px;
+    }
+
+    #nadname {
+        font-size: 22px;
+        word-spacing: 40px;
+    }
+
+    #name {
+        font-size: 40px;
+    }
+
+    label {
+        font-size: 26px;
+    }
+
+    input,
+    select {
+        font-size: 28px;
+    }
+
+    input[type="file"] {
+        font-size: 18px;
+    }
+
+    button {
+        font-size: 60px;
+    }
+}

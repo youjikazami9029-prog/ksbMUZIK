@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*шрифты*/
+@font-face {
+    font-family: "aboutgroup";
+    src: url("ofont.ru_Greengoth.ttf") format("truetype");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "forname";
+    src: url("HeavytalPersonalUse-j9ngy.ttf") format("truetype");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "fornadname";
+    src: url("PickysideRegular-vn7w4.otf") format("opentype");
+    font-display: swap;
+}
+
+/* страница */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: url("images (2).jpg") center / cover no-repeat;
+}
+
+/* форма */
+.quadro {
+    width: 100%;
+    max-width: 520px;
+    padding: 30px;
+    background-color: black;
+    border-radius: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.quadro > div {
+    min-width: 0; /* чтобы file-input не раздувал колонку */
+}
+
+.logo {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.logo a {
+    display: block;
+}
+
+p,
+a,
+label,
+input,
+button,
+select {
+    font-weight: normal;
+    color: white;
+    transition: 0.3s;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover,
+button:hover {
+    transform: scale(1.05);
+}
+
+a:active,
+button:active {
+    transform: scale(0.95);
+}
+
+#nadname {
+    font-family: "fornadname", sans-serif;
+    font-size: 20px;
+    word-spacing: 35px;
+}
+
+#name {
+    font-family: "forname", sans-serif;
+    font-size: 35px;
+}
+
+/* поля */
+label {
+    display: block;
+    font-family: "fornadname", sans-serif;
+    font-size: 20px;
+    padding: 0 0 5px 10px;
+}
+
+input,
+select {
+    width: 100%;
+    background-color: black;
+    outline: none;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-family: "aboutgroup", sans-serif;
+    font-size: 25px;
+    padding: 4px 8px;
+}
+
+input:focus,
+select:focus {
+    border-color: #bbb;
+}
+
+input:invalid:not(:placeholder-shown) {
+    border-color: #ff5555;
+}
+
+select option {
+    background-color: black;
+    color: white;
+}
+
+input[type="file"] {
+    font-size: 16px;
+    padding: 8px;
+}
+
+.cvvstr input {
+    width: 90px;
+}
+
+/* расположение полей */
+.cardnumberstr { grid-column: 1; grid-row: 2; }
+.validthrustr  { grid-column: 2; grid-row: 2; }
+.cvvstr        { grid-column: 1; grid-row: 3; }
+.idcardstr     { grid-column: 1; grid-row: 4; }
+.ticketstype   { grid-column: 2; grid-row: 4; }
+
+button {
+    grid-column: 1 / -1;
+    grid-row: 5;
+    justify-self: center;
+    background-color: black;
+    font-family: "fornadname", sans-serif;
+    font-size: 50px;
+    padding: 0 30px;
+    border: 3px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+}

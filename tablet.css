@@ -1,0 +1,111 @@
+@media screen and (max-width: 769px){
+    /* шапка */
+    nav {
+        justify-content: space-between;
+        gap: 10px 20px;
+    }
+
+    #SMG,
+    #ticketsname,
+    #groupabout {
+        font-size: 33px;
+    }
+
+    #name {
+        font-size: 30px;
+    }
+
+    #nadname {
+        top: 8px;
+        left: 12px;
+        font-size: 20px;
+        word-spacing: 25px;
+    }
+
+    /* 1 стр после шапки */
+    .strnumb1 {
+        height: 340px;
+    }
+
+    .strnumb1 a {
+        font-size: 25px;
+    }
+
+    .strnumb2 {
+        left: 8%;
+        top: 22%;
+    }
+
+    .strnumb3 {
+        top: 8%;
+        left: 28%;
+    }
+
+    .strnumb4 {
+        left: 47%;
+        top: 23%;
+    }
+
+    .strnumb5 {
+        top: 2%;
+        left: 65%;
+    }
+
+    /*о группе*/
+    #agname {
+        font-size: 60px;
+    }
+
+    .aboutgroup {
+        padding: 20px;
+    }
+
+    .about_text {
+        font-size: 20px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: 250px;
+        padding: 15px;
+    }
+
+    /* билеты*/
+    .ticketsprice a {
+        font-size: 80px;
+    }
+
+    .ticketsprice {
+        min-height: 450px;
+        padding-top: 40px;
+    }
+
+    .Vipzonename,
+    .Usualzonename {
+        font-size: 70px;
+    }
+
+    .text1,
+    .text2 {
+        font-size: 25px;
+    }
+
+    /* footer */
+    #footerSC {
+        padding: 20px;
+    }
+
+    #footersmaci {
+        font-size: 60px;
+    }
+
+    footer a {
+        padding: 5px;
+        font-size: 35px;
+    }
+
+    footer img {
+        height: 30px;
+        width: 30px;
+    } v  v
+}

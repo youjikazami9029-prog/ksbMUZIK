@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KSB muzic — Buy tickets</title>
+    <link rel="stylesheet" href="anketa.css">
+    <link rel="stylesheet" href="anketatablet.css">
+    <link rel="stylesheet" href="anketamobile.css">
+</head>
+<body>
+    <form class="quadro" id="ticketform">
+        <div class="logo">
+            <a id="nadname" href="index.html">Rock Punk 16+</a>
+            <a id="name" href="index.html">KSB muzik</a>
+        </div>
+        <div class="cardnumberstr">
+            <label for="cardnumber">Card number</label>
+            <input id="cardnumber" required name="cardnumber" type="text" placeholder="**** **** **** ****" 
+            minlength="16" maxlength="20">
+        </div>
+        <div class="validthrustr">
+            <label for="validthru">Valid Thru</label>
+            <input id="validthru" required name="validthru" type="text" inputmode="numeric"
+                   autocomplete="cc-exp" placeholder="MM/YY" maxlength="5"
+                   pattern="(0[1-9]|1[0-2])/[0-9]{2}">
+        </div>
+        <div class="cvvstr">
+            <label for="cvv">CVV</label>
+            <input id="cvv" required name="cvv" type="password" inputmode="numeric"
+                   autocomplete="cc-csc" placeholder="***" maxlength="3" pattern="[0-9]{3}">
+        </div>
+        <div class="idcardstr">
+            <label for="idcard">ID card file (both sides)</label>
+            <input id="idcard" type="file" name="idcard" required accept="image/*,.pdf" multiple>
+        </div>
+        <div class="ticketstype">
+            <label for="ticketstype">Tickets type</label>
+            <select id="ticketstype" name="ticketstype" required>
+                <option value="" disabled selected hidden>Tickets</option>
+                <option value="vip">VIP-zone</option>
+                <option value="fun">FUN-zone</option>
+            </select>
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
